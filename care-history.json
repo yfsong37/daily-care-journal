@@ -8,7 +8,8 @@
       "rest": 0,
       "pee": "Unknown",
       "poo": "Unknown",
-      "notes": "Breakfast afterwards"
+      "notes": "Breakfast afterwards",
+      "updatedAt": 0
     },
     {
       "start": 1796569200000,
@@ -17,7 +18,8 @@
       "rest": 0,
       "pee": "Unknown",
       "poo": "Unknown",
-      "notes": "Snacks"
+      "notes": "Snacks",
+      "updatedAt": 0
     },
     {
       "start": 1796583600000,
@@ -26,7 +28,8 @@
       "rest": 0,
       "pee": "Unknown",
       "poo": "Unknown",
-      "notes": "Dinner afterwards"
+      "notes": "Dinner afterwards",
+      "updatedAt": 0
     },
     {
       "start": 1796607000000,
@@ -35,7 +38,8 @@
       "rest": 0,
       "pee": "Yes",
       "poo": "Unknown",
-      "notes": "Pee approximately 10 seconds"
+      "notes": "Pee approximately 10 seconds",
+      "updatedAt": 0
     },
     {
       "start": 1796632200000,
@@ -44,7 +48,8 @@
       "rest": 10,
       "pee": "Unknown",
       "poo": "Unknown",
-      "notes": "Breakfast afterwards; 10-minute coffee stop excluded"
+      "notes": "Breakfast afterwards; 10-minute coffee stop excluded",
+      "updatedAt": 0
     },
     {
       "start": 1796652000000,
@@ -53,7 +58,18 @@
       "rest": 0,
       "pee": "Yes",
       "poo": "No",
-      "notes": "Sniffing and pee"
+      "notes": "Sniffing and pee",
+      "updatedAt": 0
+    },
+    {
+      "start": 1796670511754,
+      "end": 1796671839378,
+      "type": "Evening",
+      "rest": 0,
+      "pee": "Yes",
+      "poo": "No",
+      "notes": "",
+      "updatedAt": 1796671846164
     }
   ]
 }
