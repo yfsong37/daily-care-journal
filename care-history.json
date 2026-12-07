@@ -1,0 +1,59 @@
+{
+  "version": 1,
+  "rows": [
+    {
+      "start": 1796547600000,
+      "end": null,
+      "type": "Morning",
+      "rest": 0,
+      "pee": "Unknown",
+      "poo": "Unknown",
+      "notes": "Breakfast afterwards"
+    },
+    {
+      "start": 1796569200000,
+      "end": null,
+      "type": "Afternoon",
+      "rest": 0,
+      "pee": "Unknown",
+      "poo": "Unknown",
+      "notes": "Snacks"
+    },
+    {
+      "start": 1796583600000,
+      "end": null,
+      "type": "Evening",
+      "rest": 0,
+      "pee": "Unknown",
+      "poo": "Unknown",
+      "notes": "Dinner afterwards"
+    },
+    {
+      "start": 1796607000000,
+      "end": null,
+      "type": "Overnight",
+      "rest": 0,
+      "pee": "Yes",
+      "poo": "Unknown",
+      "notes": "Pee approximately 10 seconds"
+    },
+    {
+      "start": 1796632200000,
+      "end": 1796634480000,
+      "type": "Morning",
+      "rest": 10,
+      "pee": "Unknown",
+      "poo": "Unknown",
+      "notes": "Breakfast afterwards; 10-minute coffee stop excluded"
+    },
+    {
+      "start": 1796652000000,
+      "end": 1796652600000,
+      "type": "Afternoon",
+      "rest": 0,
+      "pee": "Yes",
+      "poo": "No",
+      "notes": "Sniffing and pee"
+    }
+  ]
+}
