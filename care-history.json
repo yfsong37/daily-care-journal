@@ -46,10 +46,10 @@
       "end": 1796634480000,
       "type": "Morning",
       "rest": 10,
-      "pee": "Unknown",
-      "poo": "Unknown",
+      "pee": "Yes",
+      "poo": "Yes",
       "notes": "Breakfast afterwards; 10-minute coffee stop excluded",
-      "updatedAt": 0
+      "updatedAt": 1796671897099
     },
     {
       "start": 1796652000000,
