@@ -92,14 +92,15 @@
       "updatedAt": 1796717385438
     },
     {
-      "start": 1796734314367,
-      "end": 1796734315667,
+      "start": 1796731200000,
+      "end": 1796732100000,
       "type": "Afternoon",
       "rest": 0,
       "pee": "Yes",
       "poo": "Yes",
-      "notes": "",
-      "updatedAt": 1796734321799
+      "notes": "Approximate start and duration confirmed by carer.",
+      "updatedAt": 1796734602109,
+      "originalStart": 1796734314367
     }
   ]
 }
