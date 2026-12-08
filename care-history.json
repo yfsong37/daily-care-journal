@@ -118,9 +118,9 @@
       "type": "Evening",
       "rest": 0,
       "pee": "Yes",
-      "poo": "Unknown",
+      "poo": "No",
       "notes": "",
-      "updatedAt": 1796753520486
+      "updatedAt": 1796753522754
     }
   ]
 }
