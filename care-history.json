@@ -138,11 +138,11 @@
       "start": 1796804581707,
       "end": 1796809566671,
       "type": "Morning",
-      "rest": 0,
+      "rest": 40,
       "pee": "Yes",
       "poo": "Yes",
       "notes": "",
-      "updatedAt": 1796809570983
+      "updatedAt": 1796809574706
     }
   ]
 }
