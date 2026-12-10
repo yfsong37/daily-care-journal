@@ -184,9 +184,9 @@
       "type": "Morning",
       "rest": 0,
       "pee": "Yes",
-      "poo": "Unknown",
+      "poo": "Yes",
       "notes": "",
-      "updatedAt": 1796892239056
+      "updatedAt": 1796892240318
     }
   ]
 }
