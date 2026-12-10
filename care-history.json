@@ -216,10 +216,10 @@
       "end": 1796927920665,
       "type": "Evening",
       "rest": 0,
-      "pee": "Unknown",
-      "poo": "Unknown",
+      "pee": "Yes",
+      "poo": "No",
       "notes": "",
-      "updatedAt": 1796927920665
+      "updatedAt": 1796927923848
     }
   ]
 }
