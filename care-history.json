@@ -205,10 +205,10 @@
       "end": 1796908545850,
       "type": "Afternoon extra",
       "rest": 0,
-      "pee": "Unknown",
-      "poo": "Unknown",
+      "pee": "Yes",
+      "poo": "No",
       "notes": "",
-      "updatedAt": 1796908546633
+      "updatedAt": 1796908550136
     }
   ]
 }
