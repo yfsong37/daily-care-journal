@@ -237,11 +237,11 @@
       "start": 1796976120603,
       "end": 1796977693333,
       "type": "Morning",
-      "rest": 0,
+      "rest": 10,
       "pee": "Yes",
       "poo": "Yes",
       "notes": "",
-      "updatedAt": 1796977697052
+      "updatedAt": 1796977700815
     }
   ]
 }
