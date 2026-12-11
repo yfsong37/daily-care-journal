@@ -250,9 +250,9 @@
       "type": "Afternoon",
       "rest": 0,
       "pee": "Yes",
-      "poo": "Unknown",
+      "poo": "Yes",
       "notes": "",
-      "updatedAt": 1796996157023
+      "updatedAt": 1796996158153
     }
   ]
 }
