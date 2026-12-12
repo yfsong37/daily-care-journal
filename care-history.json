@@ -282,10 +282,10 @@
       "end": 1797059327058,
       "type": "Overnight",
       "rest": 0,
-      "pee": "Unknown",
-      "poo": "Unknown",
+      "pee": "Yes",
+      "poo": "No",
       "notes": "",
-      "updatedAt": 1797059327059
+      "updatedAt": 1797059329874
     }
   ]
 }
