@@ -778,9 +778,9 @@
       "type": "Afternoon extra",
       "rest": 0,
       "pee": "Yes",
-      "poo": "Unknown",
+      "poo": "Yes",
       "notes": "",
-      "updatedAt": 1798042430902
+      "updatedAt": 1798042434837
     }
   ]
 }
