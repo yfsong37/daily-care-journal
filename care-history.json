@@ -744,10 +744,10 @@
       "end": 1798012914967,
       "type": "Morning",
       "rest": 0,
-      "pee": "Unknown",
-      "poo": "Unknown",
+      "pee": "Yes",
+      "poo": "Yes",
       "notes": "",
-      "updatedAt": 1798012914968
+      "updatedAt": 1798012917723
     }
   ]
 }
