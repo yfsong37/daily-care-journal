@@ -789,9 +789,9 @@
       "type": "Overnight",
       "rest": 0,
       "pee": "Yes",
-      "poo": "Unknown",
+      "poo": "Yes",
       "notes": "",
-      "updatedAt": 1798064966458
+      "updatedAt": 1798064969803
     }
   ]
 }
