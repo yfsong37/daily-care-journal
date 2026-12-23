@@ -770,6 +770,17 @@
       "poo": "No",
       "notes": "",
       "updatedAt": 1798035265038
+    },
+    {
+      "originalStart": 1798040801254,
+      "start": 1798040801254,
+      "end": 1798042428612,
+      "type": "Afternoon extra",
+      "rest": 0,
+      "pee": "Unknown",
+      "poo": "Unknown",
+      "notes": "",
+      "updatedAt": 1798042428612
     }
   ]
 }
