@@ -799,10 +799,10 @@
       "end": 1798101453041,
       "type": "Morning",
       "rest": 0,
-      "pee": "Unknown",
-      "poo": "Unknown",
+      "pee": "Yes",
+      "poo": "Yes",
       "notes": "",
-      "updatedAt": 1798101453042
+      "updatedAt": 1798101455728
     }
   ]
 }
