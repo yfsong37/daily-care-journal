@@ -866,9 +866,9 @@
       "type": "Bedtime",
       "rest": 0,
       "pee": "Yes",
-      "poo": "Unknown",
+      "poo": "No",
       "notes": "",
-      "updatedAt": 1798230749407
+      "updatedAt": 1798230750675
     }
   ]
 }
