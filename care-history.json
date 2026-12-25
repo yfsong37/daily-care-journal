@@ -865,10 +865,10 @@
       "end": 1798230746731,
       "type": "Bedtime",
       "rest": 0,
-      "pee": "Unknown",
+      "pee": "Yes",
       "poo": "Unknown",
       "notes": "",
-      "updatedAt": 1798230746731
+      "updatedAt": 1798230749407
     }
   ]
 }
