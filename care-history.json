@@ -843,10 +843,10 @@
       "end": 1798186725415,
       "type": "Morning",
       "rest": 0,
-      "pee": "Unknown",
-      "poo": "Unknown",
+      "pee": "Yes",
+      "poo": "Yes",
       "notes": "",
-      "updatedAt": 1798186725416
+      "updatedAt": 1798186728357
     }
   ]
 }
