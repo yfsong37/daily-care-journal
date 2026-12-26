@@ -891,6 +891,17 @@
       "poo": "No",
       "notes": "",
       "updatedAt": 1798295115390
+    },
+    {
+      "originalStart": 1798319615586,
+      "start": 1798319615586,
+      "end": 1798326565727,
+      "type": "Overnight",
+      "rest": 0,
+      "pee": "Unknown",
+      "poo": "Unknown",
+      "notes": "",
+      "updatedAt": 1798326565727
     }
   ]
 }
