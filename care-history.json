@@ -910,9 +910,9 @@
       "type": "Morning",
       "rest": 0,
       "pee": "Yes",
-      "poo": "Unknown",
+      "poo": "Yes",
       "notes": "",
-      "updatedAt": 1798362686306
+      "updatedAt": 1798362687499
     }
   ]
 }
